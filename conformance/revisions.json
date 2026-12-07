@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/MeltInterfaceTechnologies/DivingStationProtocolSpecs",
+  "spec_commit": "745e3903dc17f51d3e30e18d9dfa61bca7f0781f",
+  "mock_commit": "5eed15efb38220fd0f0a700282511519d9de3d9c",
+  "fixture_commit": "5eed15efb38220fd0f0a700282511519d9de3d9c",
+  "spec_files": {
+    "docs/ds_protocol_v2.md": "8db8edc0118c7dfa5d142e51a74da1116abb5e9d6122e7e57e98efd37a7f70aa",
+    "docs/ds_protocol_v2_EN.md": "56f3a2eac3ece1bd34a1990c8e3363561750eb0830bb48a0225cb7c8dd911ff6"
+  },
+  "mock_files": {
+    ".github/workflows/protocol-tests.yml": "6c64569cbd44460e9c1f3cd41aebe59fc339253721f553c4562519e647e2d6a5",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "dd8a1fa618a5ba735933c2a4c02ac23c7bdbbf437b88e2902f35da19b94a7ed2",
+    "ds_mock/__init__.py": "e2bd5361a732026493d23ac2c9bdd8c66987ec1b502436e27f988daf1df100a8",
+    "ds_mock/core.py": "f52f09f0a733508f06f5738646ad9e0cfc5e53a06b26fa34ef0e6da5e0a65e24",
+    "ds_mock/demo.py": "b8b4e215daed6959b741ec6d8b522e71063fb64c1e09498bf33a44b551dae689",
+    "ds_mock/protocol.py": "c6d41affc6e2a4d887b483bb157099eca64ba40fe88ccf50b72e5750851b2c00",
+    "ds_mock/replay.py": "4c6f60dfe8e234daaa2e2df3d60f20d343716e6e4e11ba6336be1ea2d139d000",
+    "ds_mock/server.py": "603d806432c1979e1101dfb269a1afedee06beeed2dc5c10ed1d436273972aa7",
+    "ds_mock/wire.py": "3fb1d563a8ee24f2f77e2dc83e162c8ae00260c0f964c7311cb59ab63002794b",
+    "integration_tests/test_udp.py": "c156270c97615722da2e8a813920a62b5e4dbafb9ae0208367f56bf98bc6131c",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_fixtures.py": "394bb7d0c7283c1dd80502a22a736b7d8e52e9ff351b96c8ccda2fdb1eeb9f22",
+    "tests/test_runtime_policies.py": "9d4c2d04ab0a6ed8aa107b0f603f69715093d0b033a6704e187b199fabae15e4",
+    "tools/__init__.py": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1",
+    "tools/audit_public.py": "0f611524fb856f749812a681772b35f9639857870a149b571c2e0c335378ea20",
+    "tools/check_ci_snapshot.py": "d27b5ad39a80f5847fd154515acd0190a206d2da2ee137eebb4c2faddefb4316",
+    "tools/check_oracle_sensitivity.py": "25c4423e003f5fa8b9ed82f769e3943ae0e872476eb3ef53b144e176afedee55",
+    "tools/verify_snapshot.py": "9aee9d305bf3a5e61d1ff31d7c8b9ff624c38cbf4cce259554320987964c2727"
+  },
+  "fixture_files": {
+    "fixtures/v2/commands.json": "14b0abb4b6b6637514fe8e477de19130396d7b7e15b16e2a32203862ce7082a2",
+    "fixtures/v2/delivery.json": "4baf6119c9a0e05e4b171d4efcaf15a802ca3d0ab176657eeb8e3e6a7dbc22d8",
+    "fixtures/v2/layout-sentinels.json": "472577517d7d7aa0c9b8c3689917311699ea3146e0c88b41fdab6d5b8f20e1c3",
+    "fixtures/v2/normal-stream.json": "54a60e1723d33abd3c43485e6d1a55e566ea27a6c7774ae31d2008506cede5e9",
+    "fixtures/v2/scenarios/approval.json": "b01f275cbc2bf5442ffcdc9a4149ec3a2ea46c5456cf3ee8628ff95e98acc41a",
+    "fixtures/v2/scenarios/delivery-faults.json": "3fc82791f32c3d0bf0aee711322f39c8fa0ac5237ec3f468ee65e53f4e8dfbbf",
+    "fixtures/v2/scenarios/expiry.json": "2ca3f0c3c1d5645ca3b77789bebd36099409872c829e4f2404075cea2525f9e3",
+    "fixtures/v2/scenarios/identity.json": "9e63896b21a72224233248b38d655ce603f2e84d4e5e8527da3ea58b33f720d1",
+    "fixtures/v2/scenarios/sessions.json": "61df1ddfcb585f1c91c3f6b1e8eb3c558ed8dbcac4237323de83d34d36f5d557",
+    "fixtures/v2/wire.json": "10a4d3e44fb7999381c9f67a7ae06184b17bf4303a9aeb3ede5fd2ed8a8c28a3"
+  }
+}
